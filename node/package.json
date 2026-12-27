@@ -1,0 +1,12 @@
+{
+  "description": "Island Calm Probability \u2014 calm favorite-carry bot for predicted-predictions-week-01",
+  "name": "island-calm-probability",
+  "private": true,
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs",
+    "test": "node --test ../tests/strategy.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
